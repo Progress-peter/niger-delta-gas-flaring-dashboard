@@ -1,0 +1,311 @@
+site_id,state,region,category,lat,lon,bcm_total,yrs_active,first_yr,last_yr,bcm_19_24,active2024,facility,ftype,bcm_2012,bcm_2024,status,pct_change,chg_bcm
+NDF0001,Bayelsa,offshore,upstream,3.142142307509622,6.8231318886916075,0.8884,13,2012,2024,0.0595,1,,Upstream gas flare,0.1041,0.0334,Active both years,-67.9,-0.0707
+NDF0002,Bayelsa,offshore,upstream,3.4654901528137403,5.561364090792618,2.5432,13,2012,2024,0.163,1,,Upstream gas flare,0.0976,0.1078,Active both years,10.5,0.0102
+NDF0003,Rivers,offshore,upstream,3.532265,7.432432,0.0071,2,2012,2015,0.0,0,,Upstream gas flare,0.0039,0.0,Stopped by 2024,,-0.0039
+NDF0004,Rivers,offshore,upstream,3.53426,7.423295999999999,0.0073,4,2012,2015,0.0,0,,Upstream gas flare,0.0025,0.0,Stopped by 2024,,-0.0025
+NDF0005,Rivers,offshore,upstream,3.5755936036335005,7.393797183423311,2.6599,13,2012,2024,0.143,1,,Upstream gas flare,0.3655,0.1367,Active both years,-62.6,-0.2288
+NDF0006,Rivers,offshore,upstream,3.8549465179075386,6.980330213888683,0.7973,13,2012,2024,0.0421,1,,Upstream gas flare,0.1041,0.0988,Active both years,-5.1,-0.0053
+NDF0007,Bayelsa,offshore,upstream,3.940531477421433,6.397559593148727,0.9364,13,2012,2024,0.0621,1,,Upstream gas flare,0.104,0.0403,Active both years,-61.2,-0.0637
+NDF0008,Rivers,offshore,upstream,3.953861152591609,7.774897561161836,0.2914,12,2012,2023,0.0212,0,,Upstream gas flare,0.0259,0.0,Stopped by 2024,,-0.0259
+NDF0009,Rivers,offshore,upstream,3.955454745410062,7.758342446200628,0.1863,12,2012,2023,0.0145,0,,Upstream gas flare,0.0209,0.0,Stopped by 2024,,-0.0209
+NDF0010,Rivers,offshore,upstream,3.978651499779074,7.757773251568305,0.1379,13,2012,2024,0.0117,1,,Upstream gas flare,0.0094,0.0162,Active both years,72.3,0.0068
+NDF0011,Rivers,offshore,upstream,3.989544501373016,7.2899533375085825,2.1549,13,2012,2024,0.1012,1,,Upstream gas flare,0.2906,0.0794,Active both years,-72.7,-0.2112
+NDF0012,Rivers,offshore,upstream,4.017283958325384,7.491967934881147,1.8947,13,2012,2024,0.1669,1,,Upstream gas flare,0.0505,0.2113,Active both years,318.4,0.1608
+NDF0013,Rivers,offshore,upstream,4.035098536810107,7.68611625784954,0.2874,12,2012,2023,0.0205,0,,Upstream gas flare,0.0296,0.0,Stopped by 2024,,-0.0296
+NDF0014,Akwa Ibom,offshore,upstream,4.101753626407082,8.171371420392436,0.2957,13,2012,2024,0.0062,1,,Upstream gas flare,0.0665,0.0091,Active both years,-86.3,-0.0574
+NDF0015,Akwa Ibom,offshore,upstream,4.1056741096611145,7.799599078839304,0.3122,11,2012,2024,0.0286,1,,Upstream gas flare,0.0788,0.0282,Active both years,-64.2,-0.0506
+NDF0016,Rivers,offshore,upstream,4.106520322484246,7.624821760931874,0.6359,12,2012,2024,0.0472,1,,Upstream gas flare,0.045,0.023,Active both years,-48.9,-0.022
+NDF0017,Akwa Ibom,offshore,upstream,4.12824242672708,8.096215379039803,0.7292,13,2012,2024,0.0116,1,,Upstream gas flare,0.1961,0.0235,Active both years,-88.0,-0.1726
+NDF0018,Rivers,offshore,upstream,4.135591948936298,7.515794526059809,0.804,13,2012,2024,0.0504,1,,Upstream gas flare,0.0448,0.0348,Active both years,-22.3,-0.01
+NDF0019,Akwa Ibom,offshore,upstream,4.142151000000001,8.041926,0.0059,4,2012,2015,0.0,0,,Upstream gas flare,0.002,0.0,Stopped by 2024,,-0.002
+NDF0020,Akwa Ibom,offshore,upstream,4.146133786846352,7.97212264867469,2.5081,13,2012,2024,0.152,1,,Upstream gas flare,0.2506,0.1415,Active both years,-43.5,-0.1091
+NDF0021,Akwa Ibom,offshore,upstream,4.156079999999999,8.044803,0.0632,4,2012,2015,0.0,0,,Upstream gas flare,0.0083,0.0,Stopped by 2024,,-0.0083
+NDF0022,Akwa Ibom,offshore,upstream,4.187277,8.234907,0.0065,1,2012,2012,0.0,0,,Upstream gas flare,0.0065,0.0,Stopped by 2024,,-0.0065
+NDF0023,Akwa Ibom,offshore,upstream,4.221011036925575,8.333954178483426,0.1032,7,2012,2018,0.0,0,,Upstream gas flare,0.0282,0.0,Stopped by 2024,,-0.0282
+NDF0024,Akwa Ibom,offshore,upstream,4.242779343981066,7.794357148338938,0.3344,13,2012,2024,0.0125,1,,Upstream gas flare,0.0346,0.0071,Active both years,-79.5,-0.0275
+NDF0025,Akwa Ibom,offshore,upstream,4.242977199992781,8.322561379052098,0.0293,2,2012,2018,0.0,0,,Upstream gas flare,0.0252,0.0,Stopped by 2024,,-0.0252
+NDF0026,Akwa Ibom,offshore,upstream,4.271849254144094,8.337916479698096,0.5424,13,2012,2024,0.0324,1,,Upstream gas flare,0.0666,0.0425,Active both years,-36.2,-0.0241
+NDF0027,Akwa Ibom,offshore,upstream,4.289515750803168,8.16700761501649,1.8211,13,2012,2024,0.1226,1,,Upstream gas flare,0.0972,0.0923,Active both years,-5.0,-0.0049
+NDF0028,Rivers,offshore,upstream,4.304559027826663,7.659777620047375,3.3041,13,2012,2024,0.2155,1,,Upstream gas flare,0.241,0.1691,Active both years,-29.8,-0.0719
+NDF0029,Akwa Ibom,offshore,upstream,4.316796550779717,8.366627973615307,1.4845,13,2012,2024,0.0787,1,,Upstream gas flare,0.1329,0.058,Active both years,-56.4,-0.0749
+NDF0030,Bayelsa,offshore,upstream,4.326645094114414,5.82156121987029,0.6341,13,2012,2024,0.0311,1,,Upstream gas flare,0.0865,0.0138,Active both years,-84.0,-0.0727
+NDF0031,Bayelsa,offshore,upstream,4.338187293222155,5.925634048573452,0.6988,13,2012,2024,0.0385,1,,Upstream gas flare,0.0682,0.0363,Active both years,-46.8,-0.0319
+NDF0032,Rivers,offshore,upstream,4.348334999999999,7.111666999999999,0.0363,5,2012,2016,0.0,0,,Upstream gas flare,0.0119,0.0,Stopped by 2024,,-0.0119
+NDF0033,Rivers,offshore,upstream,4.349814056895631,7.312239975878643,0.1679,6,2012,2017,0.0,0,,Upstream gas flare,0.0652,0.0,Stopped by 2024,,-0.0652
+NDF0034,Akwa Ibom,offshore,upstream,4.353955200318894,8.245442380147415,0.2904,10,2012,2024,0.0287,1,,Upstream gas flare,0.0433,0.0361,Active both years,-16.6,-0.0072
+NDF0035,Akwa Ibom,offshore,upstream,4.365201774120919,7.998060030164419,0.7774,13,2012,2024,0.0288,1,,Upstream gas flare,0.0342,0.0103,Active both years,-69.9,-0.0239
+NDF0036,Bayelsa,offshore,upstream,4.367023430287719,5.791220729377359,0.0666,9,2012,2023,0.007,0,,Upstream gas flare,0.0085,0.0,Stopped by 2024,,-0.0085
+NDF0037,Bayelsa,onshore,upstream,4.4013620965406846,6.646580840711401,0.261,6,2012,2017,0.0,0,,Upstream gas flare,0.0747,0.0,Stopped by 2024,,-0.0747
+NDF0038,Akwa Ibom,offshore,upstream,4.403797188773956,7.82848719566907,0.7926,13,2012,2024,0.0578,1,,Upstream gas flare,0.0551,0.029,Active both years,-47.4,-0.0261
+NDF0039,Rivers,onshore,downstream_gas,4.415368993792725,7.140534742335265,0.5707,12,2012,2024,0.0405,1,Nigeria LNG (Bonny Island),Gas plant / LNG flare,0.0407,0.0334,Active both years,-17.9,-0.0073
+NDF0040,Rivers,onshore,downstream_gas,4.423498528521884,7.155449299727062,1.1883,13,2012,2024,0.0882,1,Nigeria LNG (Bonny Island),Gas plant / LNG flare,0.0935,0.1865,Active both years,99.5,0.093
+NDF0041,Bayelsa,onshore,upstream,4.433530459945894,6.3248509304226745,0.3917,13,2012,2024,0.0307,1,,Upstream gas flare,0.0132,0.021,Active both years,59.1,0.0078
+NDF0042,Bayelsa,onshore,upstream,4.441565948561709,6.361397429437629,0.4019,13,2012,2024,0.0309,1,,Upstream gas flare,0.0132,0.0387,Active both years,193.2,0.0255
+NDF0043,Bayelsa,onshore,upstream,4.451732372175259,6.283482522623738,0.0892,13,2012,2024,0.0064,1,,Upstream gas flare,0.0053,0.0071,Active both years,34.0,0.0018
+NDF0044,Bayelsa,onshore,upstream,4.453285901782635,6.325574774157155,0.3257,13,2012,2024,0.018,1,,Upstream gas flare,0.0129,0.0379,Active both years,193.8,0.025
+NDF0045,Rivers,offshore,upstream,4.468972849288509,7.196162215949791,0.0985,12,2012,2024,0.0082,1,,Upstream gas flare,0.0289,0.016,Active both years,-44.6,-0.0129
+NDF0046,Bayelsa,onshore,upstream,4.526649474793155,6.6324102807433265,0.6632,12,2012,2024,0.0364,1,,Upstream gas flare,0.1001,0.009,Active both years,-91.0,-0.0911
+NDF0047,Rivers,onshore,upstream,4.529872272955347,6.818588118953638,0.6497,12,2012,2024,0.0334,1,,Upstream gas flare,0.0901,0.0333,Active both years,-63.0,-0.0568
+NDF0048,Bayelsa,onshore,upstream,4.53993687421768,6.503401129524629,0.244,13,2012,2024,0.0134,1,,Upstream gas flare,0.0211,0.0052,Active both years,-75.4,-0.0159
+NDF0049,Bayelsa,onshore,upstream,4.549608929367488,6.665935581462618,0.2651,13,2012,2024,0.019,1,,Upstream gas flare,0.03,0.0178,Active both years,-40.7,-0.0122
+NDF0050,Rivers,onshore,upstream,4.552326894360449,7.044991807447705,0.6236,13,2012,2024,0.0468,1,,Upstream gas flare,0.0387,0.0372,Active both years,-3.9,-0.0015
+NDF0051,Akwa Ibom,onshore,upstream,4.552558471367528,8.010328648440108,1.3804,12,2012,2024,0.08,1,,Upstream gas flare,0.1322,0.0729,Active both years,-44.9,-0.0593
+NDF0052,Bayelsa,offshore,upstream,4.554632721473849,4.615873328984996,0.8106,13,2012,2024,0.05,1,,Upstream gas flare,0.0637,0.0103,Active both years,-83.8,-0.0534
+NDF0053,Bayelsa,onshore,upstream,4.556151178418185,5.921254877775864,0.5158,13,2012,2024,0.0342,1,,Upstream gas flare,0.0665,0.0058,Active both years,-91.3,-0.0607
+NDF0054,Rivers,onshore,upstream,4.556560660471111,7.003778103810296,0.7972,13,2012,2024,0.0502,1,,Upstream gas flare,0.0565,0.0639,Active both years,13.1,0.0074
+NDF0055,Rivers,onshore,upstream,4.559275661621646,6.975401470723627,0.5464,13,2012,2024,0.0216,1,,Upstream gas flare,0.0615,0.0188,Active both years,-69.4,-0.0427
+NDF0056,Bayelsa,onshore,upstream,4.560470942381053,6.710078844536275,0.3705,13,2012,2024,0.0191,1,,Upstream gas flare,0.0417,0.0157,Active both years,-62.4,-0.026
+NDF0057,Akwa Ibom,offshore,upstream,4.576775226015418,8.42260294530658,0.0427,13,2012,2024,0.0028,1,,Upstream gas flare,0.0053,0.0019,Active both years,-64.2,-0.0034
+NDF0058,Akwa Ibom,onshore,upstream,4.581908244041563,8.190615918244381,0.1887,11,2012,2024,0.0159,1,,Upstream gas flare,0.0008,0.0184,Active both years,2200.0,0.0176
+NDF0059,Akwa Ibom,onshore,upstream,4.605989332983448,8.015762887297093,0.064,10,2012,2024,0.0105,1,,Upstream gas flare,0.0017,0.0034,Active both years,100.0,0.0017
+NDF0060,Rivers,onshore,upstream,4.626014666965402,6.814761006335025,0.2997,11,2012,2022,0.0173,0,,Upstream gas flare,0.0514,0.0,Stopped by 2024,,-0.0514
+NDF0061,Bayelsa,onshore,upstream,4.6288572719192205,6.2636243779113405,1.1945,13,2012,2024,0.0543,1,,Upstream gas flare,0.1308,0.045,Active both years,-65.6,-0.0858
+NDF0062,Rivers,onshore,upstream,4.653556941957526,7.059547539304345,0.556,13,2012,2024,0.0466,1,,Upstream gas flare,0.0083,0.0358,Active both years,331.3,0.0275
+NDF0063,Bayelsa,onshore,upstream,4.6558131548142265,6.614917624551348,0.5782,13,2012,2024,0.0485,1,,Upstream gas flare,0.0358,0.0548,Active both years,53.1,0.019
+NDF0064,Bayelsa,onshore,upstream,4.6614551375735145,6.077168351704116,0.3902,11,2012,2024,0.033,1,,Upstream gas flare,0.0886,0.0032,Active both years,-96.4,-0.0854
+NDF0065,Rivers,onshore,upstream,4.729128801393813,7.119035243377098,0.0356,7,2012,2021,0.0048,0,,Upstream gas flare,0.0148,0.0,Stopped by 2024,,-0.0148
+NDF0066,Bayelsa,onshore,upstream,4.753028999999999,6.029979999999999,0.0103,2,2012,2013,0.0,0,,Upstream gas flare,0.0081,0.0,Stopped by 2024,,-0.0081
+NDF0067,Rivers,onshore,downstream_oil,4.762286400705664,7.110649346294701,0.2383,7,2012,2018,0.0,0,Port Harcourt Refinery (Alesa-Eleme),Refinery flare,0.0615,0.0,Stopped by 2024,,-0.0615
+NDF0068,Bayelsa,onshore,upstream,4.800622183330302,6.090024130564885,0.3067,12,2012,2024,0.0257,1,,Upstream gas flare,0.0569,0.0062,Active both years,-89.1,-0.0507
+NDF0069,Bayelsa,offshore,upstream,4.802712653438667,5.311740101690219,0.3523,13,2012,2024,0.0254,1,,Upstream gas flare,0.0123,0.0225,Active both years,82.9,0.0102
+NDF0070,Bayelsa,onshore,upstream,4.813948119906649,5.961774035555812,0.6351,13,2012,2024,0.0496,1,,Upstream gas flare,0.0732,0.0729,Active both years,-0.4,-0.0003
+NDF0071,Rivers,onshore,upstream,4.833712497109811,7.106414698421997,0.1259,13,2012,2024,0.0076,1,,Upstream gas flare,0.0194,0.0161,Active both years,-17.0,-0.0033
+NDF0072,Rivers,onshore,upstream,4.842353572845397,7.254365147752809,0.2871,13,2012,2024,0.0254,1,,Upstream gas flare,0.0174,0.0572,Active both years,228.7,0.0398
+NDF0073,Bayelsa,onshore,upstream,4.851238376986444,5.691979907789944,0.649,11,2012,2022,0.0288,0,,Upstream gas flare,0.0454,0.0,Stopped by 2024,,-0.0454
+NDF0074,Rivers,onshore,upstream,4.865750636151906,7.24755422644598,0.2053,13,2012,2024,0.0164,1,,Upstream gas flare,0.0093,0.0326,Active both years,250.5,0.0233
+NDF0075,Bayelsa,onshore,upstream,4.880423884696487,5.615304411281826,0.5361,13,2012,2024,0.0226,1,,Upstream gas flare,0.1244,0.0289,Active both years,-76.8,-0.0955
+NDF0076,Bayelsa,onshore,upstream,4.885793310821408,6.372383651305452,0.1044,10,2012,2022,0.0062,0,,Upstream gas flare,0.0116,0.0,Stopped by 2024,,-0.0116
+NDF0077,Rivers,onshore,upstream,4.892869970614213,7.119879455758242,0.3314,13,2012,2024,0.0415,1,,Upstream gas flare,0.0089,0.0956,Active both years,974.2,0.0867
+NDF0078,Bayelsa,onshore,upstream,4.91308714061764,5.7736244720363015,0.3953,13,2012,2024,0.0105,1,,Upstream gas flare,0.0368,0.0064,Active both years,-82.6,-0.0304
+NDF0079,Rivers,onshore,upstream,4.929200714715656,6.653714221242724,0.0904,12,2012,2024,0.0044,1,,Upstream gas flare,0.0219,0.0059,Active both years,-73.1,-0.016
+NDF0080,Rivers,onshore,upstream,4.930384180979876,7.016118287049522,0.2772,13,2012,2024,0.0262,1,,Upstream gas flare,0.0092,0.04,Active both years,334.8,0.0308
+NDF0081,Rivers,onshore,upstream,4.9335711287944815,6.9763608607278105,0.2668,13,2012,2024,0.0196,1,,Upstream gas flare,0.021,0.041,Active both years,95.2,0.02
+NDF0082,Abia,onshore,upstream,4.980603039753136,7.182268226046978,0.3144,13,2012,2024,0.0225,1,,Upstream gas flare,0.0405,0.0488,Active both years,20.5,0.0083
+NDF0083,Rivers,onshore,upstream,4.981332943326986,6.683950497388657,0.0934,6,2012,2017,0.0,0,,Upstream gas flare,0.0321,0.0,Stopped by 2024,,-0.0321
+NDF0084,Rivers,onshore,upstream,4.982626309547927,7.11763784415076,0.1534,13,2012,2024,0.0186,1,,Upstream gas flare,0.015,0.0647,Active both years,331.3,0.0497
+NDF0085,Rivers,onshore,upstream,4.986924243510823,7.1685313479950326,0.0438,7,2012,2018,0.0,0,,Upstream gas flare,0.0119,0.0,Stopped by 2024,,-0.0119
+NDF0086,Bayelsa,onshore,upstream,5.001859049575104,5.686925898885553,0.345,13,2012,2024,0.0056,1,,Upstream gas flare,0.0958,0.0113,Active both years,-88.2,-0.0845
+NDF0087,Rivers,onshore,upstream,5.007653460902894,6.811424372908943,0.0338,10,2012,2022,0.0039,0,,Upstream gas flare,0.0073,0.0,Stopped by 2024,,-0.0073
+NDF0088,Rivers,onshore,upstream,5.008330988640765,7.0190835083561085,0.119,13,2012,2024,0.0114,1,,Upstream gas flare,0.019,0.012,Active both years,-36.8,-0.007
+NDF0089,Bayelsa,onshore,upstream,5.018549572000003,6.300150686055816,0.603,13,2012,2024,0.0263,1,,Upstream gas flare,0.0663,0.0333,Active both years,-49.8,-0.033
+NDF0090,Bayelsa,onshore,upstream,5.02541174719238,6.3587303216551,0.0898,10,2012,2024,0.0065,1,,Upstream gas flare,0.0198,0.0034,Active both years,-82.8,-0.0164
+NDF0091,Rivers,onshore,upstream,5.099829659475436,6.506721083367579,1.1137,13,2012,2024,0.058,1,,Upstream gas flare,0.1013,0.0588,Active both years,-42.0,-0.0425
+NDF0092,Rivers,onshore,upstream,5.112733654586421,6.556685125579754,0.0389,7,2012,2024,0.0031,1,,Upstream gas flare,0.0096,0.0055,Active both years,-42.7,-0.0041
+NDF0093,Rivers,onshore,upstream,5.192826864534493,6.761898558280858,0.2837,12,2012,2024,0.0252,1,,Upstream gas flare,0.0345,0.0078,Active both years,-77.4,-0.0267
+NDF0094,Rivers,onshore,upstream,5.238078539418808,6.626902873686886,0.5803,13,2012,2024,0.0229,1,,Upstream gas flare,0.0776,0.014,Active both years,-82.0,-0.0636
+NDF0095,Rivers,onshore,upstream,5.246959631376579,6.660319930969826,0.0667,13,2012,2024,0.0047,1,,Upstream gas flare,0.0052,0.0044,Active both years,-15.4,-0.0008
+NDF0096,Rivers,onshore,upstream,5.250289517136609,6.599836520847616,1.6568,13,2012,2024,0.0929,1,,Upstream gas flare,0.2687,0.0794,Active both years,-70.5,-0.1893
+NDF0097,Delta,offshore,upstream,5.330927200945717,5.208995185611402,0.1283,13,2012,2024,0.0108,1,,Upstream gas flare,0.0174,0.0025,Active both years,-85.6,-0.0149
+NDF0098,Delta,onshore,upstream,5.336731207411268,5.352433318522645,0.0065,6,2012,2018,0.0,0,,Upstream gas flare,0.0007,0.0,Stopped by 2024,,-0.0007
+NDF0099,Delta,onshore,upstream,5.345314999999999,5.367339,0.0164,2,2012,2013,0.0,0,,Upstream gas flare,0.0145,0.0,Stopped by 2024,,-0.0145
+NDF0100,Delta,onshore,upstream,5.356346959857833,6.144113639455049,0.1485,13,2012,2024,0.0097,1,,Upstream gas flare,0.0127,0.0121,Active both years,-4.7,-0.0006
+NDF0101,Delta,offshore,upstream,5.358961913844253,4.342025194110752,1.9622,13,2012,2024,0.1392,1,,Upstream gas flare,0.1615,0.0737,Active both years,-54.4,-0.0878
+NDF0102,Delta,onshore,upstream,5.360428976764547,5.3247933760182775,0.0671,13,2012,2024,0.0042,1,,Upstream gas flare,0.0084,0.0048,Active both years,-42.9,-0.0036
+NDF0103,Delta,offshore,upstream,5.376515806910541,5.307933934891392,0.1711,10,2012,2021,0.0091,0,,Upstream gas flare,0.0304,0.0,Stopped by 2024,,-0.0304
+NDF0104,Rivers,onshore,upstream,5.386425033795076,6.657228624107477,1.9156,13,2012,2024,0.1532,1,,Upstream gas flare,0.1401,0.1021,Active both years,-27.1,-0.038
+NDF0105,Delta,offshore,upstream,5.386741170258842,4.58991196549493,0.6824,9,2012,2024,0.0399,1,,Upstream gas flare,0.1543,0.0567,Active both years,-63.3,-0.0976
+NDF0106,Delta,onshore,upstream,5.410993040866081,5.319265949486521,0.0977,13,2012,2024,0.0051,1,,Upstream gas flare,0.0122,0.0118,Active both years,-3.3,-0.0004
+NDF0107,Delta,onshore,upstream,5.431359889151955,5.267845903557338,0.0503,13,2012,2024,0.0022,1,,Upstream gas flare,0.0093,0.0015,Active both years,-83.9,-0.0078
+NDF0108,Delta,onshore,upstream,5.434134572902211,5.88439117058249,1.2255,13,2012,2024,0.0899,1,,Upstream gas flare,0.076,0.0695,Active both years,-8.6,-0.0065
+NDF0109,Delta,offshore,upstream,5.436465500474461,5.140920966774727,0.6919,13,2012,2024,0.0492,1,,Upstream gas flare,0.0699,0.1285,Active both years,83.8,0.0586
+NDF0110,Delta,onshore,upstream,5.447944438478744,5.879731872256955,0.6603,13,2012,2024,0.0522,1,,Upstream gas flare,0.0636,0.0239,Active both years,-62.4,-0.0397
+NDF0111,Delta,onshore,upstream,5.459420077609754,6.179753603313066,0.234,13,2012,2024,0.0218,1,,Upstream gas flare,0.0381,0.0149,Active both years,-60.9,-0.0232
+NDF0112,Rivers,onshore,upstream,5.459479304745501,6.694900880352405,0.8501,13,2012,2024,0.0698,1,,Upstream gas flare,0.1209,0.0502,Active both years,-58.5,-0.0707
+NDF0113,Delta,onshore,upstream,5.488438585422977,6.243696478859177,0.1763,8,2012,2024,0.0032,1,,Upstream gas flare,0.0479,0.0076,Active both years,-84.1,-0.0403
+NDF0114,Delta,onshore,upstream,5.489829254467477,6.135761396106484,0.1773,13,2012,2024,0.0185,1,,Upstream gas flare,0.0159,0.0221,Active both years,39.0,0.0062
+NDF0115,Delta,onshore,upstream,5.516105272392563,5.9377590106407645,0.7305,13,2012,2024,0.0731,1,,Upstream gas flare,0.0372,0.1055,Active both years,183.6,0.0683
+NDF0116,Delta,onshore,upstream,5.535072840826634,5.537489877668173,0.1298,13,2012,2024,0.008,1,,Upstream gas flare,0.0165,0.012,Active both years,-27.3,-0.0045
+NDF0117,Delta,onshore,upstream,5.536173386141455,5.1948124321449365,0.5396,13,2012,2024,0.0287,1,,Upstream gas flare,0.0806,0.0151,Active both years,-81.3,-0.0655
+NDF0118,Delta,offshore,upstream,5.5378521921865165,5.091720308851334,0.2172,13,2012,2024,0.0155,1,,Upstream gas flare,0.0241,0.0016,Active both years,-93.4,-0.0225
+NDF0119,Delta,onshore,upstream,5.538796777952955,5.89457437871037,0.1741,13,2012,2024,0.0187,1,,Upstream gas flare,0.0091,0.0282,Active both years,209.9,0.0191
+NDF0120,Imo,onshore,upstream,5.544743611017284,6.68350333853826,0.1827,12,2012,2023,0.0071,0,,Upstream gas flare,0.0299,0.0,Stopped by 2024,,-0.0299
+NDF0121,Imo,onshore,upstream,5.545463712585375,6.764318981096324,0.0333,9,2012,2020,0.0019,0,,Upstream gas flare,0.0095,0.0,Stopped by 2024,,-0.0095
+NDF0122,Delta,onshore,upstream,5.548833127113951,6.013219480359812,0.0988,12,2012,2024,0.0138,1,,Upstream gas flare,0.0037,0.0227,Active both years,513.5,0.019
+NDF0123,Delta,offshore,upstream,5.559773606589747,5.072584136318066,1.2889,13,2012,2024,0.1276,1,,Upstream gas flare,0.1341,0.224,Active both years,67.0,0.0899
+NDF0124,Delta,onshore,downstream_oil,5.562318263782967,5.714374708712278,0.3635,9,2012,2024,0.0112,1,Warri Refinery (Ekpan),Refinery flare,0.071,0.0031,Active both years,-95.6,-0.0679
+NDF0125,Delta,onshore,upstream,5.568519684681679,6.305020663133482,0.5193,13,2012,2024,0.0561,1,,Upstream gas flare,0.0336,0.0378,Active both years,12.5,0.0042
+NDF0126,Delta,offshore,upstream,5.574026615902025,5.058830670603834,0.2175,12,2012,2023,0.0118,0,,Upstream gas flare,0.0324,0.0,Stopped by 2024,,-0.0324
+NDF0127,Delta,offshore,upstream,5.59780076822084,4.989277578575504,0.2332,6,2012,2017,0.0,0,,Upstream gas flare,0.0489,0.0,Stopped by 2024,,-0.0489
+NDF0128,Delta,offshore,upstream,5.600465178231545,5.109040971561415,0.4772,13,2012,2024,0.0217,1,,Upstream gas flare,0.059,0.0094,Active both years,-84.1,-0.0496
+NDF0129,Delta,onshore,upstream,5.614911119761446,5.201695343877229,0.8313,13,2012,2024,0.0765,1,,Upstream gas flare,0.0542,0.0475,Active both years,-12.4,-0.0067
+NDF0130,Imo,onshore,upstream,5.619320850944835,6.814849669391936,0.7084,13,2012,2024,0.0367,1,,Upstream gas flare,0.1091,0.0427,Active both years,-60.9,-0.0664
+NDF0131,Delta,onshore,upstream,5.624103000000001,5.173105,0.1998,5,2012,2016,0.0,0,,Upstream gas flare,0.0631,0.0,Stopped by 2024,,-0.0631
+NDF0132,Imo,onshore,upstream,5.634581467576175,6.6694480663588775,1.227,13,2012,2024,0.0804,1,,Upstream gas flare,0.2473,0.0637,Active both years,-74.2,-0.1836
+NDF0133,Delta,onshore,upstream,5.6519436982504505,6.069421484353284,0.1017,9,2012,2024,0.0051,1,,Upstream gas flare,0.0292,0.0076,Active both years,-74.0,-0.0216
+NDF0134,Delta,onshore,upstream,5.654759043432651,5.147669419984929,0.2051,12,2012,2024,0.0019,1,,Upstream gas flare,0.0476,0.0007,Active both years,-98.5,-0.0469
+NDF0135,Delta,onshore,upstream,5.659710154633084,6.516765192681986,1.9877,13,2012,2024,0.1529,1,,Upstream gas flare,0.1164,0.1119,Active both years,-3.9,-0.0045
+NDF0136,Imo,onshore,upstream,5.661316814030023,6.706050559125179,0.2004,11,2012,2022,0.012,0,,Upstream gas flare,0.022,0.0,Stopped by 2024,,-0.022
+NDF0137,Delta,onshore,upstream,5.666343133830479,6.394192786781716,0.3649,13,2012,2024,0.0355,1,,Upstream gas flare,0.0103,0.0281,Active both years,172.8,0.0178
+NDF0138,Delta,onshore,upstream,5.673360775792976,5.274704640761413,0.1604,12,2012,2024,0.0064,1,,Upstream gas flare,0.0571,0.0052,Active both years,-90.9,-0.0519
+NDF0139,Delta,onshore,upstream,5.685007564829992,6.359477768592762,1.5794,13,2012,2024,0.1394,1,,Upstream gas flare,0.0298,0.0855,Active both years,186.9,0.0557
+NDF0140,Delta,offshore,upstream,5.686002,5.053255,0.4154,4,2012,2015,0.0,0,,Upstream gas flare,0.1321,0.0,Stopped by 2024,,-0.1321
+NDF0141,Ondo,offshore,upstream,5.708636348303415,4.481120493423585,1.6735,13,2012,2024,0.1435,1,,Upstream gas flare,0.0952,0.1448,Active both years,52.1,0.0496
+NDF0142,Delta,onshore,upstream,5.7154628442811575,6.4213155151829415,0.4401,13,2012,2024,0.0311,1,,Upstream gas flare,0.0163,0.03,Active both years,84.0,0.0137
+NDF0143,Delta,onshore,upstream,5.716303140033969,6.4862161946264125,1.0707,12,2012,2024,0.0699,1,,Upstream gas flare,0.0286,0.0377,Active both years,31.8,0.0091
+NDF0144,Delta,offshore,upstream,5.717818,5.004658999999999,0.1467,4,2012,2015,0.0,0,,Upstream gas flare,0.0476,0.0,Stopped by 2024,,-0.0476
+NDF0145,Delta,offshore,upstream,5.7270266896653546,4.831441291697014,0.2088,11,2012,2022,0.0088,0,,Upstream gas flare,0.0142,0.0,Stopped by 2024,,-0.0142
+NDF0146,Ondo,offshore,upstream,5.738629,4.725934,0.1961,5,2012,2016,0.0,0,,Upstream gas flare,0.0584,0.0,Stopped by 2024,,-0.0584
+NDF0147,Delta,offshore,upstream,5.759183960138231,4.92342502916298,0.1165,6,2012,2022,0.001,0,,Upstream gas flare,0.0375,0.0,Stopped by 2024,,-0.0375
+NDF0148,Delta,offshore,upstream,5.775776478199619,4.889697781920168,0.6428,13,2012,2024,0.0421,1,,Upstream gas flare,0.0338,0.0989,Active both years,192.6,0.0651
+NDF0149,Delta,onshore,upstream,5.783964322711699,5.428441703078275,0.5612,12,2012,2024,0.0339,1,,Upstream gas flare,0.0647,0.028,Active both years,-56.7,-0.0367
+NDF0150,Delta,onshore,upstream,5.81710209108267,5.200913436077676,0.3019,12,2012,2024,0.0063,1,,Upstream gas flare,0.1245,0.0024,Active both years,-98.1,-0.1221
+NDF0151,Delta,onshore,upstream,5.82340781401338,6.442063674661769,0.1995,10,2012,2024,0.0213,1,,Upstream gas flare,0.0001,0.0088,Active both years,8700.0,0.0087
+NDF0152,Ondo,offshore,upstream,5.828326,4.797094,0.1394,4,2012,2015,0.0,0,,Upstream gas flare,0.0303,0.0,Stopped by 2024,,-0.0303
+NDF0153,Delta,onshore,upstream,5.860686548430727,5.133099513661216,0.3287,13,2012,2024,0.0148,1,,Upstream gas flare,0.111,0.0212,Active both years,-80.9,-0.0898
+NDF0154,Delta,onshore,upstream,5.863110934287933,5.691074892732266,0.2486,13,2012,2024,0.0152,1,,Upstream gas flare,0.0288,0.0184,Active both years,-36.1,-0.0104
+NDF0155,Ondo,offshore,upstream,5.870000953364525,4.939625892233091,0.138,3,2012,2018,0.0,0,,Upstream gas flare,0.0815,0.0,Stopped by 2024,,-0.0815
+NDF0156,Ondo,offshore,upstream,5.881479000000001,4.834437,0.5568,5,2012,2016,0.0,0,,Upstream gas flare,0.1487,0.0,Stopped by 2024,,-0.1487
+NDF0157,Delta,onshore,upstream,5.882161189198109,6.218003778507521,0.9038,13,2012,2024,0.0513,1,,Upstream gas flare,0.098,0.022,Active both years,-77.6,-0.076
+NDF0158,Delta,onshore,upstream,5.900584363832641,5.5828050953898645,1.7239,13,2012,2024,0.1398,1,,Upstream gas flare,0.1332,0.1134,Active both years,-14.9,-0.0198
+NDF0159,Ondo,onshore,upstream,5.916131,5.016220000000001,0.2011,4,2012,2015,0.0,0,,Upstream gas flare,0.0748,0.0,Stopped by 2024,,-0.0748
+NDF0160,Edo,onshore,upstream,6.013519724589666,5.865412725578137,1.6021,13,2012,2024,0.1132,1,,Upstream gas flare,0.0988,0.1105,Active both years,11.8,0.0117
+NDF0161,Edo,onshore,upstream,6.038325396235028,5.717705365920265,0.331,13,2012,2024,0.0211,1,,Upstream gas flare,0.0173,0.0089,Active both years,-48.6,-0.0084
+NDF0162,Edo,onshore,upstream,6.06266500307602,5.586722704520772,1.5647,13,2012,2024,0.1268,1,,Upstream gas flare,0.1983,0.1333,Active both years,-32.8,-0.065
+NDF0163,Edo,onshore,upstream,6.0653092858611455,5.437359833786766,0.5174,13,2012,2024,0.0519,1,,Upstream gas flare,0.0359,0.0707,Active both years,96.9,0.0348
+NDF0164,Edo,onshore,upstream,6.153582156263878,5.342729015037063,0.4372,13,2012,2024,0.0285,1,,Upstream gas flare,0.0446,0.025,Active both years,-43.9,-0.0196
+NDF0168,Rivers,onshore,upstream,4.493544,7.270566,0.0262,4,2013,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0169,Bayelsa,onshore,upstream,4.649068693558606,6.632070574998163,0.0318,9,2013,2022,0.0043,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0170,Bayelsa,onshore,upstream,5.197570864409159,6.491109991205034,0.0441,9,2013,2022,0.0032,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0171,Delta,onshore,upstream,5.327174084348639,6.241751973738377,0.2083,12,2013,2024,0.0216,1,,Upstream gas flare,0.0,0.0177,New since 2012,,0.0177
+NDF0172,Delta,onshore,upstream,5.687409242823104,6.591335367462435,0.3939,11,2013,2024,0.0586,1,,Upstream gas flare,0.0,0.0327,New since 2012,,0.0327
+NDF0173,Bayelsa,onshore,upstream,4.419969753030211,6.517355854815509,0.1616,8,2014,2021,0.0166,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0174,Bayelsa,onshore,upstream,4.783947977869033,5.651320833519166,0.0368,6,2014,2024,0.0107,1,,Upstream gas flare,0.0,0.0087,New since 2012,,0.0087
+NDF0175,Delta,onshore,upstream,5.524436750896776,5.467920109834112,0.8294,10,2014,2024,0.0844,1,,Upstream gas flare,0.0,0.0816,New since 2012,,0.0816
+NDF0176,Delta,onshore,upstream,5.6880325334947255,5.377329300779417,0.33,11,2014,2024,0.0348,1,,Upstream gas flare,0.0,0.0295,New since 2012,,0.0295
+NDF0177,Delta,onshore,upstream,5.95125289233597,5.050687205420411,0.8275,11,2014,2024,0.1036,1,,Upstream gas flare,0.0,0.1468,New since 2012,,0.1468
+NDF0178,Delta,onshore,upstream,5.70242,6.440111,0.0033,1,2015,2015,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0179,Rivers,offshore,upstream,3.550763,7.375655,0.0004,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0180,Rivers,offshore,upstream,3.992583,7.319985,0.0046,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0181,Akwa Ibom,offshore,upstream,4.229148,7.783489,0.0005,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0182,Akwa Ibom,offshore,upstream,4.246554,7.812136,0.0008,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0183,Rivers,offshore,upstream,4.266619,7.660682,0.0031,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0184,Rivers,offshore,upstream,4.267598,7.699209,0.0008,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0185,Rivers,offshore,upstream,4.270214,7.681446,0.0043,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0186,Rivers,offshore,upstream,4.288516501512199,7.703322625191824,0.0055,2,2016,2020,0.0004,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0187,Rivers,offshore,upstream,4.291192,7.613467999999999,0.0031,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0188,Akwa Ibom,offshore,upstream,4.292182,7.721053,0.0025,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0189,Rivers,offshore,upstream,4.294682,7.625059,0.0109,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0190,Rivers,offshore,upstream,4.304136,7.624234,0.0175,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0191,Rivers,offshore,upstream,4.312478,7.600701,0.0009,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0192,Rivers,offshore,upstream,4.312515964098264,7.627493502354972,0.0295,6,2016,2024,0.0034,1,,Upstream gas flare,0.0,0.003,New since 2012,,0.003
+NDF0193,Rivers,offshore,upstream,4.319046,7.592881,0.001,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0194,Rivers,offshore,upstream,4.344494,7.630321,0.0009,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0195,Rivers,offshore,upstream,4.350828,7.640258,0.0016,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0196,Rivers,offshore,upstream,4.357427,7.633773000000001,0.0003,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0197,Rivers,offshore,upstream,4.444543,7.134001,0.0005,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0198,Rivers,onshore,upstream,4.459761703188885,7.468413007475513,0.4099,6,2016,2024,0.0812,1,,Upstream gas flare,0.0,0.0505,New since 2012,,0.0505
+NDF0199,Bayelsa,offshore,upstream,4.503479,5.717151,0.0009,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0200,Bayelsa,onshore,upstream,4.505060141949847,5.727655871511657,0.0085,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0201,Bayelsa,onshore,upstream,4.507524874818873,5.740007801057432,0.1747,5,2016,2024,0.0435,1,,Upstream gas flare,0.0,0.0103,New since 2012,,0.0103
+NDF0202,Akwa Ibom,onshore,upstream,4.551267,7.968982,0.0017,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0203,Bayelsa,onshore,upstream,5.058408,6.283969,0.0067,1,2016,2016,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0204,Delta,onshore,upstream,5.771496945121848,6.626860867719644,0.1794,5,2016,2020,0.0296,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0205,Bayelsa,offshore,upstream,3.001953,6.716387,0.0035,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0206,Rivers,offshore,upstream,4.012609,7.520558000000001,0.0055,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0207,Akwa Ibom,offshore,upstream,4.120594,7.987084,0.0008,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0208,Akwa Ibom,offshore,upstream,4.163627,7.937273,0.0009,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0209,Akwa Ibom,offshore,upstream,4.170838,7.945941,0.0006,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0210,Akwa Ibom,offshore,upstream,4.174016,7.960539,0.0009,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0211,Akwa Ibom,offshore,upstream,4.17891,7.978079,0.0008,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0212,Akwa Ibom,offshore,upstream,4.262741,8.183292,0.0005,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0213,Akwa Ibom,offshore,upstream,4.263037,8.145522,0.0011,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0214,Akwa Ibom,offshore,upstream,4.266015,7.790659,0.0004,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0215,Rivers,offshore,upstream,4.26717,7.672762,0.0005,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0216,Rivers,offshore,upstream,4.270494,7.641153,0.0014,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0217,Akwa Ibom,offshore,upstream,4.317285,8.338764,0.0006,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0218,Rivers,offshore,upstream,4.324642,7.621273,0.0026,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0219,Rivers,onshore,upstream,4.425924999999999,6.910129,0.0019,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0220,Akwa Ibom,onshore,upstream,4.544909,8.03688,0.0017,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0221,Rivers,onshore,upstream,4.554484121397202,6.900554079533291,0.0817,7,2017,2023,0.0122,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0222,Rivers,onshore,upstream,4.622961,6.912772,0.0005,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0223,Rivers,onshore,upstream,4.685338,7.097316,0.0007,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0224,Imo,onshore,upstream,5.3544686954208895,6.841017425360195,0.0458,7,2017,2024,0.0076,1,,Upstream gas flare,0.0,0.0098,New since 2012,,0.0098
+NDF0225,Delta,onshore,upstream,5.375415621929236,6.03990458500359,0.0082,5,2017,2021,0.0015,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0226,Delta,onshore,upstream,5.521987765921632,6.058687856249502,0.1808,8,2017,2024,0.0288,1,,Upstream gas flare,0.0,0.0154,New since 2012,,0.0154
+NDF0227,Delta,onshore,upstream,5.721904489128255,6.515111886777282,0.0903,2,2017,2018,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0228,Ondo,offshore,upstream,5.974340415135928,4.8436201386247015,0.0018,3,2017,2024,0.0007,1,,Upstream gas flare,0.0,0.0007,New since 2012,,0.0007
+NDF0229,Edo,onshore,upstream,6.075036,5.562606,0.0012,1,2017,2017,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0231,Bayelsa,offshore,upstream,3.446408,5.557613,0.0078,1,2018,2018,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0232,Rivers,offshore,upstream,4.288106114198589,7.674833451923258,0.0104,3,2018,2021,0.0026,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0233,Rivers,onshore,downstream_gas,4.4286882585312055,7.170924779363023,0.015,2,2018,2021,0.0053,0,Nigeria LNG (Bonny Island),Gas plant / LNG flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0234,Rivers,onshore,upstream,4.50642,7.267215,0.0004,1,2018,2018,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0235,Rivers,onshore,upstream,4.705065,7.116365,0.0023,1,2018,2018,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0236,Bayelsa,onshore,upstream,4.992829570142595,5.554846888251494,0.0573,7,2018,2024,0.0094,1,,Upstream gas flare,0.0,0.0119,New since 2012,,0.0119
+NDF0237,Rivers,onshore,upstream,5.400426696797004,6.596588841472667,0.0182,2,2018,2019,0.0106,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0238,Imo,onshore,upstream,5.504268650207544,6.831842043565163,0.399,7,2018,2024,0.0635,1,,Upstream gas flare,0.0,0.1471,New since 2012,,0.1471
+NDF0239,Delta,onshore,upstream,5.657633104372988,6.5354063794335415,0.0306,3,2018,2020,0.0088,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0240,Delta,onshore,upstream,5.803128407627166,6.560978476099188,0.1476,6,2018,2023,0.0294,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0241,Delta,onshore,upstream,5.971758,5.647269,0.0018,1,2018,2018,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0242,Edo,onshore,upstream,6.126847185288638,6.0149752579996925,0.1066,4,2018,2021,0.0247,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0243,Edo,onshore,upstream,6.150213,5.354708,0.0096,1,2018,2018,0.0,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0244,Bayelsa,offshore,upstream,3.052594912511939,6.697835346668262,0.0824,5,2019,2024,0.0165,1,,Upstream gas flare,0.0,0.0042,New since 2012,,0.0042
+NDF0245,Akwa Ibom,offshore,upstream,4.27420583688504,8.165927121059536,0.0713,6,2019,2024,0.0119,1,,Upstream gas flare,0.0,0.0059,New since 2012,,0.0059
+NDF0246,Akwa Ibom,offshore,upstream,4.283657743703068,8.187082284377134,0.0066,2,2019,2020,0.0033,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0247,Rivers,offshore,upstream,4.292168320452807,7.654591752643288,0.0229,3,2019,2021,0.0076,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0248,Rivers,offshore,upstream,4.300149535978416,7.680490793410691,0.0314,3,2019,2021,0.0105,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0249,Rivers,onshore,upstream,4.543392242046538,7.060560210705543,0.0175,3,2019,2021,0.0058,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0250,Rivers,onshore,upstream,4.608655,7.120116,0.0002,1,2019,2019,0.0002,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0251,Bayelsa,onshore,upstream,4.816189941733668,5.951091761848715,0.0098,2,2019,2020,0.0049,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0252,Rivers,onshore,downstream_gas,4.959389566684587,6.774030730565417,0.0167,5,2019,2024,0.0033,1,,Gas plant / LNG flare,0.0,0.0041,New since 2012,,0.0041
+NDF0253,Rivers,onshore,upstream,4.966532041119892,6.642743279873566,0.0446,3,2019,2021,0.0149,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0254,Delta,onshore,upstream,5.412270162961932,5.392513657064356,0.001,2,2019,2020,0.0005,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0255,Delta,onshore,upstream,5.46480644824455,5.902441299568022,0.0003,2,2019,2020,0.0001,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0256,Delta,onshore,upstream,5.566102396987858,5.220791022476418,0.0086,2,2019,2020,0.0043,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0257,Delta,onshore,upstream,5.632463,5.1542390000000005,0.0002,1,2019,2019,0.0002,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0258,Delta,onshore,upstream,5.661059998088227,5.350469388781455,0.0017,2,2019,2020,0.0008,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0259,Delta,onshore,upstream,5.789184265846959,6.574394755918931,0.0382,2,2019,2020,0.0191,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0260,Delta,onshore,upstream,5.92430747176411,5.316235150570559,0.2781,6,2019,2024,0.0464,1,,Upstream gas flare,0.0,0.0704,New since 2012,,0.0704
+NDF0261,Ondo,onshore,upstream,5.968315,4.930772,0.0109,1,2019,2019,0.0109,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0262,Delta,onshore,upstream,6.041997029652424,6.2763560331870485,0.113,6,2019,2024,0.0188,1,,Upstream gas flare,0.0,0.0086,New since 2012,,0.0086
+NDF0263,Bayelsa,offshore,upstream,3.450643,5.566807,0.0039,1,2020,2020,0.0039,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0264,Bayelsa,offshore,upstream,3.4703970000000006,5.546239,0.009,1,2020,2020,0.009,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0265,Bayelsa,offshore,upstream,3.9360979018615323,5.870754952558608,0.3334,5,2020,2024,0.0667,1,,Upstream gas flare,0.0,0.0672,New since 2012,,0.0672
+NDF0266,Rivers,offshore,upstream,4.284019,7.646031,0.0005,1,2020,2020,0.0005,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0267,Rivers,offshore,upstream,4.320176,7.666664,0.0048,1,2020,2020,0.0048,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0268,Rivers,offshore,upstream,4.328279,7.654248,0.0011,1,2020,2020,0.0011,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0269,Rivers,onshore,upstream,5.089861463436262,6.528438316220837,0.0053,2,2020,2021,0.0027,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0270,Rivers,onshore,upstream,5.143843291768067,6.920381213040734,0.0599,5,2020,2024,0.012,1,,Upstream gas flare,0.0,0.0151,New since 2012,,0.0151
+NDF0271,Rivers,onshore,upstream,5.379692,6.674264,0.008,1,2020,2020,0.008,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0272,Delta,onshore,upstream,5.487362,5.899563,0.0001,1,2020,2020,0.0001,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0273,Delta,onshore,upstream,5.600157801387022,5.454736052343582,0.0564,5,2020,2024,0.0113,1,,Upstream gas flare,0.0,0.0161,New since 2012,,0.0161
+NDF0274,Delta,onshore,upstream,5.71000234548077,5.3360105879647834,0.0077,3,2020,2024,0.0026,1,,Upstream gas flare,0.0,0.0047,New since 2012,,0.0047
+NDF0275,Ondo,offshore,upstream,5.913973826300983,4.880113912353956,0.2387,5,2020,2024,0.0477,1,,Upstream gas flare,0.0,0.0166,New since 2012,,0.0166
+NDF0276,Edo,onshore,upstream,6.012480498579658,5.878399831821065,0.0193,2,2020,2021,0.0096,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0278,Rivers,onshore,upstream,4.998431,7.167063999999999,0.0006,1,2021,2021,0.0006,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0279,Rivers,onshore,upstream,5.424767037577654,6.595879729032303,0.0355,2,2021,2022,0.0177,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0280,Delta,onshore,upstream,5.612289,5.224178,0.0016,1,2021,2021,0.0016,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0282,Delta,onshore,upstream,5.7338273397439865,6.394660623745486,0.0961,4,2021,2024,0.024,1,,Upstream gas flare,0.0,0.0401,New since 2012,,0.0401
+NDF0283,Rivers,offshore,upstream,4.013719515762957,7.507601368896825,0.0265,3,2022,2024,0.0088,1,,Upstream gas flare,0.0,0.0078,New since 2012,,0.0078
+NDF0284,Rivers,onshore,upstream,4.660546033239077,7.070545409990014,0.0397,3,2022,2024,0.0132,1,,Upstream gas flare,0.0,0.0368,New since 2012,,0.0368
+NDF0285,Bayelsa,onshore,upstream,4.93810358866641,5.607360218049274,0.0829,3,2022,2024,0.0276,1,,Upstream gas flare,0.0,0.0248,New since 2012,,0.0248
+NDF0286,Imo,onshore,upstream,5.535171070401074,6.675058227285359,0.0572,3,2022,2024,0.0191,1,,Upstream gas flare,0.0,0.0403,New since 2012,,0.0403
+NDF0287,Delta,onshore,upstream,5.676159,6.514621,0.0026,1,2022,2022,0.0026,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0288,Delta,onshore,upstream,5.686893675438803,6.34044174671066,0.0035,2,2022,2024,0.0017,1,,Upstream gas flare,0.0,0.0007,New since 2012,,0.0007
+NDF0289,Delta,onshore,upstream,5.748859,5.539542,0.001,1,2022,2022,0.001,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0290,Akwa Ibom,onshore,upstream,4.51735443015969,7.757618698410771,0.1149,2,2023,2024,0.0574,1,,Upstream gas flare,0.0,0.1021,New since 2012,,0.1021
+NDF0291,Rivers,onshore,upstream,4.902013948546746,6.714566187139214,0.0135,2,2023,2024,0.0068,1,,Upstream gas flare,0.0,0.0121,New since 2012,,0.0121
+NDF0292,Abia,onshore,upstream,4.935473,7.28347,0.023,1,2023,2023,0.023,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0293,Imo,onshore,upstream,5.304913337977893,6.838866825873728,0.0092,2,2023,2024,0.0046,1,,Upstream gas flare,0.0,0.0065,New since 2012,,0.0065
+NDF0294,Delta,onshore,upstream,5.679562,6.378578,0.002,1,2023,2023,0.002,0,,Upstream gas flare,0.0,0.0,Intermittent (2013-2023 only),,0.0
+NDF0295,Delta,onshore,upstream,5.713044881222782,6.381770220428226,0.0314,2,2023,2024,0.0157,1,,Upstream gas flare,0.0,0.016,New since 2012,,0.016
+NDF0296,Rivers,offshore,upstream,4.016994,7.46949,0.0045,1,2024,2024,0.0045,1,,Upstream gas flare,0.0,0.0045,New since 2012,,0.0045
+NDF0297,Rivers,onshore,downstream_gas,4.419145,7.172001,0.0141,1,2024,2024,0.0141,1,Nigeria LNG (Bonny Island),Gas plant / LNG flare,0.0,0.0141,New since 2012,,0.0141
+NDF0298,Rivers,onshore,upstream,4.531912,7.031004,0.0001,1,2024,2024,0.0001,1,,Upstream gas flare,0.0,0.0001,New since 2012,,0.0001
+NDF0299,Akwa Ibom,onshore,upstream,4.644997,8.046128,0.0121,1,2024,2024,0.0121,1,,Upstream gas flare,0.0,0.0121,New since 2012,,0.0121
+NDF0300,Rivers,onshore,downstream_gas,4.696029,7.012722,0.0005,1,2024,2024,0.0005,1,,Gas plant / LNG flare,0.0,0.0005,New since 2012,,0.0005
+NDF0301,Rivers,onshore,downstream_oil,4.768143,7.101669,0.0078,1,2024,2024,0.0078,1,Port Harcourt Refinery (Alesa-Eleme),Refinery flare,0.0,0.0078,New since 2012,,0.0078
+NDF0302,Rivers,onshore,upstream,4.803694,6.664725,0.0146,1,2024,2024,0.0146,1,,Upstream gas flare,0.0,0.0146,New since 2012,,0.0146
+NDF0303,Rivers,onshore,upstream,4.893383,7.130157,0.0068,1,2024,2024,0.0068,1,,Upstream gas flare,0.0,0.0068,New since 2012,,0.0068
+NDF0304,Rivers,onshore,upstream,5.153345,6.861295,0.0152,1,2024,2024,0.0152,1,,Upstream gas flare,0.0,0.0152,New since 2012,,0.0152
+NDF0305,Imo,onshore,upstream,5.203406,6.901922,0.0067,1,2024,2024,0.0067,1,,Upstream gas flare,0.0,0.0067,New since 2012,,0.0067
+NDF0306,Imo,onshore,upstream,5.246943,6.865674,0.0098,1,2024,2024,0.0098,1,,Upstream gas flare,0.0,0.0098,New since 2012,,0.0098
+NDF0307,Rivers,onshore,upstream,5.389455,6.66804,0.0156,1,2024,2024,0.0156,1,,Upstream gas flare,0.0,0.0156,New since 2012,,0.0156
+NDF0308,Imo,onshore,upstream,5.392365,6.801812,0.0087,1,2024,2024,0.0087,1,,Upstream gas flare,0.0,0.0087,New since 2012,,0.0087
+NDF0309,Imo,onshore,upstream,5.506484,6.81579,0.0042,1,2024,2024,0.0042,1,,Upstream gas flare,0.0,0.0042,New since 2012,,0.0042
+NDF0310,Delta,onshore,upstream,5.606953,5.34391,0.0019,1,2024,2024,0.0019,1,,Upstream gas flare,0.0,0.0019,New since 2012,,0.0019
+NDF0311,Delta,onshore,downstream_gas,5.757039,5.514184,0.0097,1,2024,2024,0.0097,1,,Gas plant / LNG flare,0.0,0.0097,New since 2012,,0.0097
+NDF0312,Delta,onshore,upstream,5.822861,6.455269,0.0001,1,2024,2024,0.0001,1,,Upstream gas flare,0.0,0.0001,New since 2012,,0.0001
+NDF0313,Delta,onshore,upstream,5.823771,5.295767,0.0061,1,2024,2024,0.0061,1,,Upstream gas flare,0.0,0.0061,New since 2012,,0.0061
+NDF0314,Delta,onshore,upstream,5.833952,5.257819,0.0163,1,2024,2024,0.0163,1,,Upstream gas flare,0.0,0.0163,New since 2012,,0.0163
+NDF0315,Delta,onshore,upstream,5.89099,5.413575,0.0081,1,2024,2024,0.0081,1,,Upstream gas flare,0.0,0.0081,New since 2012,,0.0081
+NDF0316,Edo,onshore,upstream,6.018611,5.844719,0.001,1,2024,2024,0.001,1,,Upstream gas flare,0.0,0.001,New since 2012,,0.001
