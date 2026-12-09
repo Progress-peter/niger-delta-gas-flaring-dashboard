@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niger Delta Gas Flaring Dashboard · Progress Peter Akpan</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2329;--muted:#5f6b76;--line:#dfe3e8;--bg:#f6f7f9;--card:#fff;--accent:#b2182b;--blue:#2c7fb8;--orange:#e6550d;--pink:#c51b8a}
+*{box-sizing:border-box}html,body{margin:0;height:100%;font:14px/1.45 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 420px;height:100vh}
+#map{height:100%;background:#d6e6f2}
+.side{overflow-y:auto;border-left:1px solid var(--line);background:var(--bg);padding:14px 16px 24px}
+h1{font-size:17px;margin:0 0 2px}.sub{color:var(--muted);font-size:12.5px;margin:0 0 12px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+.kpi b{display:block;font-size:19px;letter-spacing:-.01em}.kpi span{font-size:11.5px;color:var(--muted)}
+.kpi b.hot{color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 12px;margin-bottom:10px}
+.card h2{font-size:13px;margin:0 0 2px}.card p.note{font-size:11.5px;color:var(--muted);margin:2px 0 8px}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.ctl button{font:500 12.5px Inter,sans-serif;border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 9px;cursor:pointer;color:var(--ink)}
+.ctl button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+select{font:13px Inter,sans-serif;padding:5px 7px;border:1px solid var(--line);border-radius:7px;background:#fff}
+label.chk{font-size:12.5px;display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.chart{position:relative;height:190px}
+.legend{position:absolute;left:10px;bottom:22px;z-index:500;background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:9px;padding:9px 11px;font-size:12px;min-width:200px;max-width:250px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.legend h3{font-size:12px;margin:0 0 5px}.legend .row{display:flex;align-items:center;gap:7px;margin:2px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none}.legend i.sq{border-radius:2px}
+.legend small{color:var(--muted);display:block;margin-top:5px;line-height:1.35}
+.pending{border:1px dashed #c9ced4;border-radius:8px;padding:10px;font-size:12.5px;color:var(--muted);background:#fafbfc}
+.leaflet-popup-content{font:12.5px/1.45 Inter,sans-serif;margin:10px 12px}.leaflet-popup-content b{font-size:13px}
+.src{font-size:11px;color:var(--muted);margin-top:10px}
+@media (max-width:900px){.app{grid-template-columns:1fr;grid-template-rows:58vh auto;height:auto}#map{height:58vh}.side{border-left:0;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div id="map" role="region" aria-label="Map of Niger Delta gas flares"></div>
+  <aside class="side">
+    <h1>Niger Delta Gas Flaring Dashboard</h1>
+    <p class="sub">VIIRS Nightfire flares 2012–2024 · Sentinel-5P TROPOMI CO and CH₄ 2019–2024 · nine Niger Delta states</p>
+    <div class="kpis" id="kpis"></div>
+
+    <div class="card">
+      <h2>Map layer</h2>
+      <div class="ctl" id="layerBtns">
+        <button data-l="change" aria-pressed="true">Flaring change</button>
+        <button data-l="co" aria-pressed="false">CO excess</button>
+        <button data-l="ch4" aria-pressed="false">Methane anomaly</button>
+      </div>
+      <div class="ctl" style="align-items:center">
+        <select id="fState" aria-label="Filter by state"><option value="">All states</option></select>
+        <select id="fRegion" aria-label="Filter by setting"><option value="">Onshore + offshore</option><option value="1">Onshore</option><option value="0">Offshore</option></select>
+        <label class="chk"><input type="checkbox" id="fPlacebo"> Placebo points</label>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 id="volTitle">Flared volume, 2012–2024</h2>
+      <p class="note">Billion cubic metres a year from VIIRS Nightfire, all flares in the nine states.</p>
+      <div class="chart"><canvas id="cVol"></canvas></div>
+    </div>
+
+    <div class="card">
+      <h2>Active flares</h2>
+      <p class="note">Flares are getting more numerous onshore while volume falls. Bars show new or relit flares each year.</p>
+      <div class="chart"><canvas id="cCount"></canvas></div>
+    </div>
+
+    <div class="card">
+      <h2>Methane over the flaring zone</h2>
+      <p class="note">Bias-corrected TROPOMI XCH₄ inside 20 km of onshore flares minus a latitude- and longitude-adjusted background, for the 21 well-sampled months (mean +5.3 ppb, positive in 17). Most months are Harmattan; cloud blocks the rainy season.</p>
+      <div class="chart"><canvas id="cCh4"></canvas></div>
+    </div>
+
+    <div class="card">
+      <h2>Sulphur dioxide</h2>
+      <div id="so2Box"></div>
+    </div>
+
+    <div class="card">
+      <h2>How to read this</h2>
+      <p class="note" style="margin:0">The CO layer shows the placebo-adjusted fixed-sector excess at each flare: downwind minus background octants on ERA5 13 UTC winds, minus the mean at 249 flare-free placebo points. Across 170 onshore flares the mean is +78 µmol/m² (95% CI 14–142). Single-site values are noisy; read the pattern, not one dot. The methane anomaly is regional and is not attributed to individual flares.</p>
+    </div>
+    <p class="src">Data: EOG VIIRS Nightfire; Copernicus Sentinel-5P TROPOMI; ECMWF ERA5. Analysis: P. P. Akpan (2026), <a href="https://doi.org/10.21203/rs.3.rs-11798156/v1" target="_blank" rel="noopener">preprint</a>. Basemap: Esri.</p>
+  </aside>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<script src="data.js"></script>
+<script>
+(function(){
+var D=window.FLARE_DATA, ST=D.states, Y=D.years;
+var STATUS={A:'Active in 2012 and 2024',N:'New since 2012',S:'Stopped by 2024',I:'Intermittent (2013–2023 only)'};
+var F=D.flares.split('|').map(function(r){var a=r.split(';');function n(x){return x===''?0:+x}
+  var id='NDF'+('000'+a[0]).slice(-4);
+  return {id:id,state:ST[+a[1]],on:+a[2],lat:+a[3],lon:+a[4],b12:n(a[5]),b24:n(a[6]),bm:n(a[7]),yrs:+a[8],st:a[9],
+    co:a[10]===''?null:(a[10]==='x'?NaN:+a[10]),fac:D.fac[id.slice(3)]||''};});
+var map=L.map('map',{preferCanvas:true,zoomSnap:.25}).setView([5.05,6.45],8);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+  {maxZoom:16,attribution:'Esri, HERE, Garmin, © OpenStreetMap contributors'}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,pane:'shadowPane'}).addTo(map);
+var layer=L.layerGroup().addTo(map), plc=L.layerGroup(), legend=L.control({position:'bottomleft'}), legDiv;
+legend.onAdd=function(){legDiv=L.DomUtil.create('div','legend');return legDiv};legend.addTo(map);
+var cur='change';
+function r(v){return 3+26*Math.sqrt(Math.max(v,0)/0.37)}
+function fmt(v,d){return v.toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function filt(){var s=document.getElementById('fState').value, g=document.getElementById('fRegion').value;
+  return F.filter(function(f){return (!s||f.state===s)&&(g===''||f.on===+g)})}
+function pop(f){var h='<b>'+f.id+'</b>'+(f.fac?'<br>'+f.fac:'')+'<br>'+f.state+' · '+(f.on?'onshore':'offshore')+'<br>Status: '+STATUS[f.st]+
+  '<br>2012: '+fmt(f.b12,3)+' BCM · 2024: '+fmt(f.b24,3)+' BCM<br>Mean 2019–24: '+fmt(f.bm,3)+' BCM/yr · '+f.yrs+' of 13 years active';
+  if(f.co!==null)h+='<br>CO excess: '+(isNaN(f.co)?'too few downwind days':(f.co>0?'+':'')+fmt(f.co,0)+' µmol/m²');return h}
+var coCols=['#2166ac','#67a9cf','#d1e5f0','#f7f7f7','#fddbc7','#ef8a62','#b2182b'],coB=[-600,-300,-100,100,300,600];
+function coCol(v){for(var i=0;i<coB.length;i++)if(v<coB[i])return coCols[i];return coCols[6]}
+var mCols=['#2166ac','#4393c3','#92c5de','#d1e5f0','#f7f7f7','#fddbc7','#f4a582','#d6604d','#b2182b'];
+function draw(){layer.clearLayers();var fs=filt();
+  if(cur==='ch4'){var g=D.mgrid,h=g.d/2,LB=['< −12','−12 to −8','−8 to −4','−4 to −1.5','−1.5 to 1.5','1.5 to 4','4 to 8','8 to 12','> 12'];
+    g.rows.forEach(function(row,i){for(var j=0;j<row.length;j++){var ch=row[j];if(ch==='.')continue;var z=ch>='a',k=z?ch.charCodeAt(0)-97:+ch,
+      la=g.lat0+i*g.d,lo=g.lon0+j*g.d;
+      L.rectangle([[la-h,lo-h],[la+h,lo+h]],{stroke:false,fillColor:mCols[k],fillOpacity:.78}).bindTooltip(LB[k]+' ppb'+(z?' · flaring zone':'')).addTo(layer)}});
+    fs.filter(function(f){return f.on&&f.bm>0}).forEach(function(f){L.circleMarker([f.lat,f.lon],{radius:2.5,stroke:false,fillColor:'#222',fillOpacity:1}).bindPopup(pop(f)).addTo(layer)});
+  }else if(cur==='co'){fs.filter(function(f){return f.co!==null}).sort(function(a,b){return Math.abs(a.co||0)-Math.abs(b.co||0)}).forEach(function(f){
+      if(isNaN(f.co))L.circleMarker([f.lat,f.lon],{radius:3,color:'#777',weight:1,fill:false}).bindPopup(pop(f)).addTo(layer);
+      else L.circleMarker([f.lat,f.lon],{radius:f.on?6.5:5.5,color:'#333',weight:.7,fillColor:coCol(f.co),fillOpacity:.95,dashArray:f.on?null:'2 2'}).bindPopup(pop(f)).addTo(layer)});
+  }else{var ord={I:0,S:1,A:2,N:3};fs.slice().sort(function(a,b){return ord[a.st]-ord[b.st]||(b.b24-a.b24)}).forEach(function(f){var o;
+      if(f.st==='I')o={radius:3,color:'#7a7a7a',weight:.5,fillColor:'#c8c8c8',fillOpacity:.9};
+      else if(f.st==='S')o={radius:r(f.b12),color:'#3d3d3d',weight:1,dashArray:'3 2',fill:false};
+      else if(f.st==='N')o={radius:r(f.b24),color:'#fff',weight:.8,fillColor:'#c51b8a',fillOpacity:.9};
+      else o={radius:r(f.b24),color:'#fff',weight:.8,fillColor:(f.b24<f.b12?'#2c7fb8':'#e6550d'),fillOpacity:.82};
+      L.circleMarker([f.lat,f.lon],o).bindPopup(pop(f)).addTo(layer)});}
+  leg();kpis(fs);}
+function leg(){var h;
+  if(cur==='change')h='<h3>Flare status, 2012 → 2024</h3><div class="row"><i style="background:#2c7fb8"></i>Active both years, decreased</div><div class="row"><i style="background:#e6550d"></i>Active both years, increased</div><div class="row"><i style="background:#c51b8a"></i>New since 2012</div><div class="row"><i style="border:1.5px dashed #3d3d3d"></i>Stopped by 2024</div><div class="row"><i style="background:#c8c8c8;border:1px solid #7a7a7a;width:8px;height:8px"></i>Intermittent 2013–2023</div><small>Circle area ∝ 2024 volume (2012 for stopped sites).</small>';
+  else if(cur==='co'){h='<h3>CO excess, µmol/m² (2019–24)</h3>';var lab=['< −600','−600 to −300','−300 to −100','−100 to 100','100 to 300','300 to 600','> 600'];
+    for(var i=6;i>=0;i--)h+='<div class="row"><i style="background:'+coCols[i]+';border:1px solid #555"></i>'+lab[i]+'</div>';
+    h+='<div class="row"><i style="border:1px solid #777"></i>Too few downwind days</div><small>Solid: onshore. Dashed: offshore (not significant). Placebo-adjusted (−46.7).</small>';}
+  else{h='<h3>XCH₄ anomaly, ppb (Nov–Feb)</h3>';var l2=['> 12','8 to 12','4 to 8','1.5 to 4','−1.5 to 1.5','−4 to −1.5','−8 to −4','−12 to −8','< −12'];
+    for(var j=8;j>=0;j--)h+='<div class="row"><i class="sq" style="background:'+mCols[j]+'"></i>'+l2[8-j]+'</div>';
+    h+='<small>0.1° cells with ≥20 retrievals, minus a background surface. Dots: onshore flares. Regional signal; wetlands are also a source.</small>';}
+  legDiv.innerHTML=h;}
+function kpis(fs){var s=document.getElementById('fState').value,g=document.getElementById('fRegion').value,all=!s&&g==='';
+  var a12=fs.filter(function(f){return f.b12>0}).length,a24=fs.filter(function(f){return f.b24>0}).length,
+      v12=fs.reduce(function(t,f){return t+f.b12},0),v24=fs.reduce(function(t,f){return t+f.b24},0),nw=fs.filter(function(f){return f.st==='N'}).length;
+  var pc=v12?Math.round((v24-v12)/v12*100):0, k=[
+   [fmt(v12,2)+' → '+fmt(v24,2),'BCM flared, 2012 → 2024'+(all?'':' (filtered)')],
+   [(pc>0?'+':'')+pc+'%','Change in flared volume',pc<0?'':'hot'],
+   [a12+' → '+a24,'Active flare sites, 2012 → 2024'],[String(nw),'Flare sites new since 2012','hot']];
+  if(all){k.push(['+78','µmol/m² CO excess at onshore flares (95% CI 14–142)','hot']);k.push(['+5.3 ppb','Methane over the flaring zone, 21 months'])}
+  document.getElementById('kpis').innerHTML=k.map(function(x){return '<div class="kpi"><b class="'+(x[2]||'')+'">'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('');
+  volChart(s,g);}
+document.querySelectorAll('#layerBtns button').forEach(function(b){b.onclick=function(){cur=b.dataset.l;
+  document.querySelectorAll('#layerBtns button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});draw()}});
+var sel=document.getElementById('fState');D.states.slice(0,8).forEach(function(s){var o=document.createElement('option');o.value=o.textContent=s;sel.appendChild(o)});
+sel.onchange=document.getElementById('fRegion').onchange=function(){draw();var s=sel.value;
+  if(s){var b=L.latLngBounds(F.filter(function(f){return f.state===s}).map(function(f){return [f.lat,f.lon]}));if(b.isValid())map.fitBounds(b.pad(.25))}};
+for(var i=0;i<D.placebo.length;i+=2)L.marker([D.placebo[i],D.placebo[i+1]],{icon:L.divIcon({className:'',html:'<span style="color:#666;font:600 11px sans-serif">×</span>',iconSize:[8,10]})}).bindTooltip('Flare-free placebo point').addTo(plc);
+document.getElementById('fPlacebo').onchange=function(e){e.target.checked?plc.addTo(map):map.removeLayer(plc)};
+Chart.defaults.font.family='Inter,sans-serif';Chart.defaults.font.size=11;Chart.defaults.color='#5f6b76';
+var vol=new Chart(document.getElementById('cVol'),{type:'bar',data:{labels:Y,datasets:[]},options:{maintainAspectRatio:false,
+  scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,title:{display:true,text:'BCM'}}},plugins:{legend:{position:'bottom',labels:{boxWidth:10}},
+  tooltip:{callbacks:{label:function(c){return c.dataset.label+': '+fmt(c.raw,2)+' BCM'}}}}}});
+function volChart(s,g){var ds;
+  if(s){ds=[{label:s,data:D.byState[s],backgroundColor:'#b2182b'}];document.getElementById('volTitle').textContent='Flared volume in '+s+', 2012–2024'}
+  else{document.getElementById('volTitle').textContent='Flared volume, 2012–2024';ds=[];
+    if(g!=='0')ds.push({label:'Onshore',data:D.on,backgroundColor:'#b2182b'});if(g!=='1')ds.push({label:'Offshore',data:D.off,backgroundColor:'#2c7fb8'})}
+  vol.data.datasets=ds;vol.update()}
+new Chart(document.getElementById('cCount'),{data:{labels:Y,datasets:[
+  {type:'line',label:'Onshore',data:D.nOn,borderColor:'#b2182b',backgroundColor:'#b2182b',pointRadius:2,tension:.2},
+  {type:'line',label:'Offshore',data:D.nOff,borderColor:'#2c7fb8',backgroundColor:'#2c7fb8',pointRadius:2,tension:.2},
+  {type:'bar',label:'New or relit',data:D.nNew,backgroundColor:'rgba(197,27,138,.35)'}]},
+  options:{maintainAspectRatio:false,scales:{x:{grid:{display:false}},y:{beginAtZero:true,title:{display:true,text:'flares'}}},plugins:{legend:{position:'bottom',labels:{boxWidth:10}}}}});
+new Chart(document.getElementById('cCh4'),{type:'bar',data:{labels:D.ch4.map(function(x){return x[0]}),datasets:[{label:'ΔXCH₄ (ppb)',data:D.ch4.map(function(x){return x[1]}),
+  backgroundColor:D.ch4.map(function(x){return x[1]>=0?'#d6604d':'#4393c3'})}]},options:{maintainAspectRatio:false,plugins:{legend:{display:false}},
+  scales:{x:{grid:{display:false},ticks:{maxRotation:90,minRotation:60}},y:{title:{display:true,text:'ppb'}}}}});
+var sb=document.getElementById('so2Box');
+if(D.so2&&D.so2.length){sb.innerHTML='<p class="note">Monthly mean TROPOMI SO₂ column over the onshore flaring zone and the background. Regional context only: flare-attributable SO₂ was below detection.</p><div class="chart"><canvas id="cSo2"></canvas></div>';
+  new Chart(document.getElementById('cSo2'),{type:'line',data:{labels:D.so2.map(function(x){return x[0]}),datasets:[
+    {label:'Flaring zone',data:D.so2.map(function(x){return x[1]}),borderColor:'#b2182b',pointRadius:0,tension:.2},
+    {label:'Background',data:D.so2.map(function(x){return x[2]}),borderColor:'#8a8f96',pointRadius:0,tension:.2}]},
+    options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{boxWidth:10}}},scales:{x:{grid:{display:false},ticks:{maxTicksLimit:8}},y:{title:{display:true,text:'µmol/m²'}}}}});}
+else sb.innerHTML='<p class="note" style="margin-bottom:6px">Flare-attributable SO₂ was not detected: the fixed-sector excess at onshore flares was indistinguishable from the placebo points at TROPOMI resolution.</p><div class="pending">The monthly regional SO₂ series (flaring zone vs background, 2019–2024) is being exported from Earth Engine and will appear here.</div>';
+draw();
+})();
+</script>
+</body>
+</html>
